@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Story</title>
+</head>
+<body>
+    <h1>AI Story Generator</h1>
+
+    <form action="/generate" method="post">
+        <textarea name="text" placeholder="Nhập nội dung truyện"></textarea><br>
+        <button type="submit">Tạo video</button>
+    </form>
+
+    {% if video %}
+        <h2>Kết quả:</h2>
+        <video width="400" controls>
+            <source src="{{ video }}" type="video/mp4">
+        </video>
+    {% endif %}
+</body>
+</html>
